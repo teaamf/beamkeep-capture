@@ -1,0 +1,14 @@
+.tools/
+.cache/
+artifacts/
+**/bin/
+**/obj/
+**/node_modules/
+extension/dist/
+*.user
+.vs/
+tmp/
+extension/.npm-cache/
+output/playwright/
+__pycache__/
+*.pyc

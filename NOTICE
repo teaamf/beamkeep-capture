@@ -1,0 +1,8 @@
+BeamKeep
+Copyright 2026 BeamKeep contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components used to build BeamKeep, or shipped in its installer, keep their own licences.
+They are listed in docs/THIRD_PARTY_NOTICES.md. The installer's Licenses folder contains the .NET
+runtime and Windows Desktop runtime licences and third-party notices, and the NSIS copying terms.
